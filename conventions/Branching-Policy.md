@@ -14,6 +14,8 @@ Given the size of our coding team, we will be using a branching policy to facili
 
 Adherence to these guidelines ensures streamlined development and maintenance processes throughout the project lifecycle.
 
+![Branching Policy](https://github.com/Shadow-Wizard-Games/TheOneEngine/wiki/assets/branching_policy.png)
+
 #### Branch Naming
 
 - **Master**: Should not be modified. Create branches from master in order to fix release bugs.
